@@ -11,7 +11,7 @@ My small static professional website. Plain HTML, CSS and JavaScript, with no bu
 
 ## Updating the CV
 
-Edit `scripts/cv-source.html`, then run `python3 scripts/export-cv-pdf.py` with Chrome or Chromium on your PATH. Check the regenerated PDF's layout before committing it.
+Replace `site/cv/Jonathan-Carson-McGeary-CV.pdf` directly.
 
 ## Deployment
 
