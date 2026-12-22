@@ -11,7 +11,7 @@ My small static professional website. Plain HTML, CSS and JavaScript, with no bu
 
 ## Updating the CV
 
-Edit `scripts/cv-source.html`, then run `python3 scripts/export-cv-pdf.py` with LibreOffice's `soffice` command on your PATH. Check the regenerated PDF's layout and tag order before committing it.
+Replace `site/cv/Jonathan-Carson-McGeary-CV.pdf` directly.
 
 ## Deployment
 
